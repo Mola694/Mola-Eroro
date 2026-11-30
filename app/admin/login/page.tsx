@@ -88,7 +88,7 @@ export default function AdminLogin() {
           onSubmit={handleLogin}
           className="bg-white border border-gray-200 p-8 rounded-2xl shadow-sm"
         >
-          <h2 className="text-2xl font-semibold mb-2">
+          <h2 className="text-2xl font-semibold mb-2 text-[#171717]">
             Welcome back
           </h2>
 
@@ -97,7 +97,7 @@ export default function AdminLogin() {
           </p>
 
           {/* EMAIL */}
-          <label className="block text-sm font-medium mb-2">
+          <label className="block text-sm font-medium mb-2 text-[#171717]">
             Email address
           </label>
 
@@ -108,11 +108,11 @@ export default function AdminLogin() {
             placeholder="Enter your email"
             required
             autoComplete="email"
-            className="w-full border border-gray-300 rounded-lg px-4 py-3 mb-5 outline-none focus:border-black"
+            className="w-full border border-gray-300 bg-white text-[#171717] placeholder:text-gray-400 rounded-lg px-4 py-3 mb-5 outline-none focus:border-black"
           />
 
           {/* PASSWORD */}
-          <label className="block text-sm font-medium mb-2">
+          <label className="block text-sm font-medium mb-2 text-[#171717]">
             Password
           </label>
 
@@ -124,7 +124,7 @@ export default function AdminLogin() {
               placeholder="Enter your password"
               required
               autoComplete="current-password"
-              className="w-full border border-gray-300 rounded-lg px-4 py-3 pr-12 outline-none focus:border-black"
+              className="w-full border border-gray-300 bg-white text-[#171717] placeholder:text-gray-400 rounded-lg px-4 py-3 pr-12 outline-none focus:border-black"
             />
 
             {/* SHOW / HIDE PASSWORD */}
@@ -132,11 +132,15 @@ export default function AdminLogin() {
               type="button"
               onClick={() => setShowPassword(!showPassword)}
               className="absolute right-4 top-1/2 -translate-y-1/2 text-gray-500 hover:text-black transition"
-              aria-label={showPassword ? "Hide password" : "Show password"}
-              title={showPassword ? "Hide password" : "Show password"}
+              aria-label={
+                showPassword ? "Hide password" : "Show password"
+              }
+              title={
+                showPassword ? "Hide password" : "Show password"
+              }
             >
               {showPassword ? (
-                // EYE SLASH
+                /* EYE SLASH */
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   width="21"
@@ -154,7 +158,7 @@ export default function AdminLogin() {
                   <path d="M6.6 6.6C4.3 8 3 12 3 12s4 7 9 7c1.2 0 2.3-.3 3.3-.8" />
                 </svg>
               ) : (
-                // EYE
+                /* EYE */
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   width="21"
