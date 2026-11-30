@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Mola Eroro || Portfolio",
+  title: "Mola Eroro",
   description:  "Portfolio of Mola Eroro — Software Developer, Graphic Artist and Music Producer.",
 };
 
